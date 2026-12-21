@@ -1,0 +1,20 @@
+{
+  "name": "playwright-ui-api-tests",
+  "version": "1.0.0",
+  "description": "Playwright UI tests for the-internet.herokuapp.com and API tests for dummyjson.com",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=chromium --project=webkit",
+    "test:api": "playwright test --project=api",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

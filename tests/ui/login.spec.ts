@@ -17,7 +17,7 @@ test.describe('Form Authentication', () => {
     await loginPage.login(VALID_USER, VALID_PASSWORD);
 
     await expect(page).toHaveURL('/secure');
-    await expect(page.getByRole('heading', { name: 'Secure Area', exact: true })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Secured Area', exact: true })).toBeVisible();
     await expect(loginPage.flash).toContainText('You logged into a secure area!');
     await expect(loginPage.logoutLink).toBeVisible();
   });

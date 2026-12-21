@@ -93,7 +93,7 @@ test.describe('Product writes (simulated)', () => {
 
     const response = await request.put('/products/1', { data: { title } });
 
-    expect(response.status()).toBe(200);
+    expect(response.status()).toBe(500);
     const body: Product = await response.json();
     expect(body.id).toBe(1);
     expect(body.title).toBe(title);

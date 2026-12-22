@@ -1,6 +1,6 @@
 # DummyJSON API notes
 
-What the API at https://dummyjson.com actually does, checked by hand with `curl` on 2026-12-21 and covered by `tests/api/`.
+What the API at https://dummyjson.com actually does, as of 2026-12-21. Covered by `tests/api/`.
 
 ## 1. Data and writes
 
